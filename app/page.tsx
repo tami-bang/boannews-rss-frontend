@@ -1,7 +1,11 @@
-import { Header } from "@/components/header"
-import { NewsList } from "@/components/news-list"
-import { Footer } from "@/components/footer"
+// page.tsx
+import { Header } from "@/components/header";
+import { Footer } from "@/components/footer";
+import { NewsList } from "@/components/news-list";
 
+/**
+ * 홈 페이지
+ */
 export default function Home() {
   return (
     <div className="min-h-screen flex flex-col bg-background">
@@ -11,5 +15,5 @@ export default function Home() {
       </main>
       <Footer />
     </div>
-  )
+  );
 }
